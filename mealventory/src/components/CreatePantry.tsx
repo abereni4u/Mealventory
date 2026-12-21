@@ -1,5 +1,9 @@
+interface CreatePantryProps{
+    onCreateClick: () => void;
+}
 
-function CreatePantry(){
+
+function CreatePantry(props: CreatePantryProps){
     return (
         /*
         <> <----- this is a React Fragment. Used to make a single parent from which to place
@@ -10,7 +14,8 @@ function CreatePantry(){
             <h1>Mealventory</h1>
             <div className="flex items-center justify-center flex-1">
                 <button className="relative bg-white border-2 
-                border-slate-900 rounded-4xl px-10 py-12 cursor-pointer"> 
+                border-slate-900 rounded-4xl px-10 py-12 cursor-pointer" 
+                onClick= {props.onCreateClick}> 
                 Create a pantry
                     <span className="absolute -bottom-3 -right-3 
                     flex items-center justify-center bg-white border-2 border-slate-900 
