@@ -1,9 +1,11 @@
 import { useState } from 'react'
+import CreatePantry from './components/CreatePantry.tsx';
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
+ return (
+    <CreatePantry />
+ );
 }
 
 export default App
