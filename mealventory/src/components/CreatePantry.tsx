@@ -8,8 +8,16 @@ function CreatePantry(){
         */
         <div className="min-h-screen flex flex-col bg-slate-100 p-8"> 
             <h1>Mealventory</h1>
-            <div className="flex items-center justify-center">
-                <button>Create a pantry</button>
+            <div className="flex items-center justify-center flex-1">
+                <button className="relative bg-white border-2 
+                border-slate-900 rounded-4xl px-10 py-12 cursor-pointer"> 
+                Create a pantry
+                    <span className="absolute -bottom-3 -right-3 
+                    flex items-center justify-center bg-white border-2 border-slate-900 
+                    rounded-2xl w-10 h-10 text-2xl leading-none pb-2 font-bold">
+                    +
+                    </span>
+                </button>
             </div>
         </div>
     );
